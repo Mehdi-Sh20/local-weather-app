@@ -97,15 +97,15 @@ cd local-weather-app
 
 #### Desktop Views
 
-![Cloudy Night Weather - Centigrade](screenshots/cloudy-night-c.jpg)
+![Cloudy Night Weather Desktop - Celsius](screenshots/cloudy-night-c.jpg)
 ---
-![Cloudy Day Weather - Centigrade](screenshots/cloudy-day-centigrade.jpg)
+![Cloudy Day Weather Desktop - Celsius](screenshots/cloudy-day-centigrade.jpg)
 ---
-![Rainy Day Weather - Centigrade](screenshots/rainy-day-weather.jpg)
+![Rainy Day Weather Desktop - Celsius](screenshots/rainy-day-weather.jpg)
 ---
-![Sunny Weather](screenshots/sunny.jpg)
+![Sunny Weather Desktop](screenshots/sunny.jpg)
 ---
-![Clear Night Weather](screenshots/clear-night-centigrade.jpg)
+![Clear Night Weather Desktop](screenshots/clear-night-centigrade.jpg)
 ---
 #### Responsive Views
 
