@@ -20,7 +20,8 @@ export const getApiLocation = async function() {
 
 
 export const getApiWeather = async function(lat, lon) {
-    const API_KEY = 'YOUR_API_KEY';        // Please enter your 'API_KEY' here!
+    
+    const API_KEY = 'YOUR_API_KEY';        // Replace with your OpenWeatherMap API key.
     
     const url = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${API_KEY}`;
 

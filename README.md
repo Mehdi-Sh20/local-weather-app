@@ -3,7 +3,7 @@
 
 ## 🔷🔹 About the Project
 
-This Local Weather App is built using Vanilla JavaScript and provides real-time weather information based on the user's approximate location.
+This Local Weather App is built using Vanilla **JavaScript** and provides real-time weather information based on the user's approximate location.
 
 It detects the user's location using IP geolocation and retrieves weather data from the OpenWeatherMap API, including temperature, humidity, timezone, weather conditions, and dynamic icons.
 
@@ -18,7 +18,16 @@ It detects the user's location using IP geolocation and retrieves weather data f
  - Weather description
  - Real-time local clock (based on the computer's local time)
  - Day/Night detection (based on the computer's local time)
+
 --- 
+
+### 🔹 Project Demo
+
+Watch the video demonstration to explore the application's features and functionality.
+
+[▶️ Watch the Demo](https://youtu.be/d2FLsotux5E)
+
+---
 
 ### 🛠️ Technologies Used
 
@@ -34,14 +43,6 @@ It detects the user's location using IP geolocation and retrieves weather data f
 
 --- 
 
-### 🔹 Project Demo
-
-Watch the video demonstration to see the application's features, functionality.
-
-[▶️ Watch the Demo](https://youtu.be/d2FLsotux5E)
-
----
-
 ### ⚙️ Configuration
 
 To run this project, you need an OpenWeatherMap API key.
@@ -55,7 +56,7 @@ Steps to get your API key:
  5. Open **app-js/api.js** and replace the API key:
 
 ```javascript
-const API_KEY = 'YOUR_API_KEY_HERE';
+const API_KEY = 'YOUR_API_KEY';
 ```
 
 ### 🔹 Project Structure
@@ -67,7 +68,7 @@ weather-app/
 │   ├── api.js
 │   └── utils.js
 ├── images/
-├── icons/
+├── icon/
 ├── screenshots/
 │
 ├── .gitignore
@@ -82,8 +83,8 @@ weather-app/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/youruser-name/weather-app.git
-cd weather-app
+git clone https://github.com/Mehdi-Sh20/local-weather-app.git
+cd local-weather-app
 ```
 
 2. Open the **project folder** in VS Code.
