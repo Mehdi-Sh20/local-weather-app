@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# local history (VS Code extension)
+.history
+
+# production build
+build/
+dist/
+
+# vite cache
+.vite/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/

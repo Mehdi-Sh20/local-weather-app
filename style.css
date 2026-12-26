@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("https://img.freepik.com/free-vector/blue-cloudy-daylight-background-weather-design_33099-512.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.header {
+  text-align: center;
+  padding-top: 100px;
+}
+.header #header-title {
+  color: #ff0000;
+  margin-bottom: 100px;
+  text-shadow: 9px 5px 4px #fff;
+  font-size: 3rem;
+  font-weight: 600;
+}
+.timezone-location {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.timezone-location .timezone {
+  color: #0000ac;
+}
+.icon {
+  width: 200px;
+  height: 200px;
+}
+.timezone-location .icon img {
+  width: 200px;
+  height: 200px;
+}
+.timezone {
+  min-height: 40px;
+}
+.degree-part {
+  margin: 70px;
+  display: inline-block;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.degree-part .degree, 
+.degree-part span {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 4em;
+  font-weight: 600;
+  color: #6a00a3;
+  margin-right: 5px;
+  transition: color 0.3s ease;
+}
+.degree-part span {
+  font-size: 3em;
+}
+.degree-part:hover .degree,
+.degree-part:hover span {
+  color: #000a7d;
+}
+.description p {
+  font-size: 2em;
+  color: #0000ac;
+  font-weight: 550;
+}
+.description .humidity {
+  font-size: 1.5em;
+  margin: 30px;
+  color: #fffb00;
+  font-weight: 600;
+}
+.description span {
+  font-size: 1.5em;
+  margin-top: 20px;
+  display: inline-block;
+  color: #0000ac;
+  font-weight: 600;
+}
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding-bottom: 3px;
+  font-size: 0.9em;
+}
+.footer p {
+  color: white;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  padding: 5px 0;
+}
+.link {
+  text-decoration: underline;
+  transition: 0.3s;
+  color: white;
+}
+.link:hover {
+  color:#e2f6ff;
+  text-decoration: underline;
+}
+.link:active {
+  color: #8bffff;
+  transform: scale(0.95);
+}     
+@media (max-width: 992px) {
+  .timezone-location {
+    justify-content: space-evenly;
+  }
+  .timezone-location .icon img {
+    width: 170px;
+    height: 170px;
+  }
+  .icon {
+    width: 170px;
+    height: 170px;
+  }
+  .degree-part .degree  {
+    font-size: 3em;
+  }
+  .degree-part span {
+    font-size: 2.5em;
+    }
+}
+@media (max-width: 768px) {
+  .timezone-location {
+    justify-content: space-evenly;
+  }
+  .degree-part {
+    margin: 90px;
+  }
+  .degree-part .degree {
+    font-size: 3em;
+  }
+  .degree-part span {
+    font-size: 2em;
+  }
+  .header #header-title {
+    font-size: 2rem;
+  }
+  .timezone-location .timezone {
+    color: #0000ac;
+    font-size: 1.6rem;
+  }
+  .timezone-location .icon img {
+    width: 140px;
+    height: 140px;
+  }
+  .icon {
+    width: 140px;
+    height: 140px;
+  }
+  .description p {
+    font-size: 1.8em;
+  }
+}
+@media (max-width: 481px) {
+  .timezone-location {
+    flex-direction: column;
+  }
+  .header {
+      padding-top: 1.5rem;
+    }
+  .degree-part .degree  {
+    font-size: 2.5em;
+  }
+  .description p {
+    margin: 0px;
+    padding-bottom: 20px;
+  }
+  .description .humidity {
+    margin: 10px;
+  }
+  .timezone-location .icon img {
+    width: 130px;
+    height: 130px;
+  }
+  .footer p {
+    padding: 3px 10px;
+  }
+  .footer .link {
+    overflow-wrap: anywhere;
+  }
+  .degree-part {
+    margin: 50px 0;
+  }
+}
